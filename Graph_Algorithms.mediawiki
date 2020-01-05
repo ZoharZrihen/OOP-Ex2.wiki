@@ -18,9 +18,9 @@ The class also implements the following methods: Copy, Initialize and Save (to t
 
 '''double shortestPathDist(int src, int dest)''' - returns the length of the shortest path between two nodes
 
-'''List<node_data> shortestPath(int src, int dest)''' - returns an ordered list of nodes, representing the shortest path
+'''List[node_data] shortestPath(int src, int dest)''' - returns an ordered list of nodes, representing the shortest path
 
-'''List<node_data> TSP(List<Integer> targets) ''' - computes a relatively short path which visit each node in the targets List
+'''List[node_data] TSP(List[Integer] targets) ''' - computes a relatively short path which visit each node in the targets List
 
 '''graph copy()''' - creates a deep copy of a graph
 
