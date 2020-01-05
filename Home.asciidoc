@@ -1,6 +1,6 @@
 = Welcome to our Graph Project 
 
-This project allows you to draw a directional weighted graph - and utilizes a GUI for I/O.
+This project allows you to draw a 3D directional weighted graph - and utilizes a GUI for I/O.
 
 You can use simple algorithms on the graph such as: Checking graph connectivity, Shortest Path between two nodes and Shortest path between a collection of nodes.
 
