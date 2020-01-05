@@ -5,3 +5,9 @@ This project allows you to draw a 3D directional weighted graph - and utilizes a
 You can use simple algorithms on the graph such as: Checking graph connectivity, Shortest Path between two nodes and Shortest path between a collection of nodes.
 
 The input can be from a serializable file or GUI input, and the output can be drawn on screen (using StdDraw library), or serializable file.
+
+== Graphic User Interface Example
+
+The node's key is represented by black integer, the edge's weight is a blue real number. The edges are red, and the direction of the graph is represented by the yellow dot - which is the destination
+
+image::https://i.imgur.com/pb97ym2.png[a]
