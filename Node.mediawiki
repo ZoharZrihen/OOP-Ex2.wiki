@@ -7,15 +7,19 @@ The node has fields such as: Key (ID), Weight, (3D) Location and more..
 '''int getKey()''' - returns the node ID.
 
 '''Point3D getLocation()''' - returns the location of this node.
+
 '''void setLocation(Point3D p)''' - set the location of this node.
 
 '''double getWeight()''' - returns the weight of this node.
+
 '''void setWeight(double w)''' - set the weight of this node.
 
 '''String getInfo()''' - returns the meta data of this node.
+
 '''void setInfo(String s)''' - set meta data for this node.
 
 '''int getTag()''' - returns temporal data used in algorithms.
+
 '''void setTag(int t)''' - set temporal data used in algorithms.
 == Constructors == 
 
