@@ -23,4 +23,9 @@ The node has fields such as: Key (ID), Weight, (3D) Location and more..
 '''void setTag(int t)''' - set temporal data used in algorithms.
 == Constructors == 
 
+'''public node()''' - default c'tor, initializes node with 0 value in all fields and an empty string info.
+
+'''public node(int k)''' - c'tor for node recives integer as node ID, creates a node with that ID at location (0,0,0) .
+
+'''public node(node n)''' - copy c'tor - creates a deep copy of a node.
 
