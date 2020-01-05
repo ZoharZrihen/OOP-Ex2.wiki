@@ -1,0 +1,30 @@
+= Class Edge =
+This class represents a set of operations on a directional edge in a directional weighted graph.
+
+The edge has fields such as: Source,Destination, Weight and more.. 
+
+== Public Methods ==
+
+'''int getSrc()''' - returns the ID of the source node
+
+'''int getDest()''' - returns the ID of the destination node
+
+'''node getSource()''' - returns the source node
+
+'''node getDestination()''' - returns the destination node
+
+'''double getWeight()''' - returns the weight of this edge
+
+'''String getInfo()''' - returns the meta data of this edge
+
+'''void setInfo(String s)''' - changes the meta data of this edge
+
+'''int getTag()''' - returns temporal data used in algorithms 
+
+'''void setTag(int t)''' - sets temporal data
+
+== Constructors ==
+
+'''public edge(node_data s, node_data d, double w)''' - c'tor creates an edge with a source, destination and weight
+
+'''public edge(edge e)''' - copy c'tor
