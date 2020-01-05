@@ -1,0 +1,4 @@
+= Class Node =
+This class represents the set of operations applicable on a node in a directional weighted graph.
+
+The node has fields such as: Key (ID), Weight, (3D) Location and more..
