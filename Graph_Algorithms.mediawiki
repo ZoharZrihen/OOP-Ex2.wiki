@@ -4,7 +4,7 @@ This class represents the "regular" Graph Theory algorithms including:
 IsConnected - Checks if the graph is connected - if you can travel the graph from any node to any node
 
 Shortest Path - There are three different algorithms: one returns the shortest distance between two nodes, another returns a list representing the shortest path between nodes, and a third returns a list representing the shortest path between a collection of nodes 
-  
+
 The class also implements the following methods: Copy, Initialize and Save (to text file) and more..
 
 == Public Methods ==
